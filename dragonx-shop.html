@@ -1,157 +1,134 @@
-</html>
 <!DOCTYPE html>
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
-<title>DRAGONX FOUR GODS SHOP</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DRAGONX VIP SHOP</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap" rel="stylesheet">
 <style>
 body{
     margin:0;
-    font-family:Arial;
-    background:#0f0f0f;
+    font-family: 'Orbitron', sans-serif;
+    background:#0a0a0a;
     color:white;
 }
 header{
-    background:linear-gradient(90deg,#ff0000,#ff9900);
+    background:linear-gradient(90deg,#ff0000,#ff7300);
     padding:20px;
     text-align:center;
-    font-size:28px;
+    font-size:30px;
     font-weight:bold;
+    letter-spacing:3px;
 }
 nav{
-    background:#1a1a1a;
-    padding:10px;
-    text-align:center;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:15px;
+    background:#111;
 }
-nav button{
-    margin:5px;
-    padding:10px 20px;
-    border:none;
-    background:#ff3300;
+nav a{
     color:white;
-    cursor:pointer;
-    font-weight:bold;
+    text-decoration:none;
+    padding:10px 20px;
+    background:#222;
+    border-radius:8px;
 }
-section{
-    padding:30px;
+nav a:hover{
+    background:#ff0000;
+}
+.section{
+    padding:40px;
+    text-align:center;
 }
 .card{
-    background:#1c1c1c;
+    background:#1a1a1a;
     padding:20px;
-    margin:15px 0;
-    border-radius:10px;
+    margin:20px auto;
+    width:250px;
+    border-radius:15px;
+    box-shadow:0 0 15px red;
 }
-button.buy{
-    background:gold;
-    color:black;
-    padding:8px 15px;
+button{
+    padding:10px 20px;
     border:none;
+    background:red;
+    color:white;
+    border-radius:8px;
     cursor:pointer;
-    font-weight:bold;
 }
-button.demo{
-    background:#00ccff;
-    color:black;
-    padding:8px 15px;
-    border:none;
-    cursor:pointer;
-    font-weight:bold;
+button:hover{
+    background:#ff7300;
 }
 footer{
-    background:#111;
     text-align:center;
-    padding:15px;
-    margin-top:30px;
+    padding:20px;
+    background:#111;
+    margin-top:40px;
 }
 </style>
-<script>
-function demoGame(game){
-    alert("Đang mở demo " + game + " (Video test sẽ được chèn tại đây)");
-}
-
-function random49k(){
-    let result = Math.random();
-    if(result < 0.6){
-        alert("Bạn nhận được ACC ỔN ÁP 🔥");
-    } else if(result < 0.9){
-        alert("Bạn nhận được ACC NGON ⚡");
-    } else{
-        alert("CHÚC MỪNG! ACC VIP 300K+ 🐲🔥");
-    }
-}
-</script>
 </head>
-
 <body>
 
 <header>
-🐉 DRAGONX FOUR GODS SHOP 🐉
-<br>
-<span style="font-size:16px;">Rồng Thức Tỉnh – Acc Cực Đỉnh</span>
+🐉 DRAGONX VIP ACC SHOP 🐉
 </header>
 
 <nav>
-<button onclick="location.href='#ff'">Free Fire</button>
-<button onclick="location.href='#lq'">Liên Quân</button>
-<button onclick="location.href='#rb'">Roblox</button>
-<button onclick="location.href='#epic'">Epic Hero Wars</button>
-<button onclick="location.href='#random'">Random 49K</button>
+<a href="#ff">Free Fire</a>
+<a href="#lq">Liên Quân</a>
+<a href="#rb">Roblox</a>
+<a href="#epic">Epic Hero War</a>
+<a href="#random">Random 49K</a>
 </nav>
 
-<section id="ff">
-<h2>🔥 Free Fire</h2>
+<div id="ff" class="section">
+<h2>🔥 ACC FREE FIRE</h2>
 <div class="card">
-Rank: Huyền Thoại<br>
-Skin: 120+<br>
-Giá: 199K<br><br>
-<button class="buy">Mua Ngay</button>
-<button class="demo" onclick="demoGame('Free Fire')">Chơi Thử Demo</button>
+<p>ACC FF FULL SKIN</p>
+<p>Giá: 199K</p>
+<button>Mua ngay</button>
 </div>
-</section>
+</div>
 
-<section id="lq">
-<h2>⚔ Liên Quân Mobile</h2>
+<div id="lq" class="section">
+<h2>⚔ ACC LIÊN QUÂN</h2>
 <div class="card">
-Tướng: 95<br>
-Skin: 60<br>
-Giá: 179K<br><br>
-<button class="buy">Mua Ngay</button>
-<button class="demo" onclick="demoGame('Liên Quân')">Chơi Thử Demo</button>
+<p>ACC LQ NHIỀU TƯỚNG</p>
+<p>Giá: 249K</p>
+<button>Mua ngay</button>
 </div>
-</section>
+</div>
 
-<section id="rb">
-<h2>🧱 Roblox</h2>
+<div id="rb" class="section">
+<h2>🎮 ACC ROBLOX</h2>
 <div class="card">
-Robux: 2500<br>
-Gamepass VIP<br>
-Giá: 149K<br><br>
-<button class="buy">Mua Ngay</button>
-<button class="demo" onclick="demoGame('Roblox')">Chơi Thử Demo</button>
+<p>ACC ROBLOX VIP</p>
+<p>Giá: 149K</p>
+<button>Mua ngay</button>
 </div>
-</section>
+</div>
 
-<section id="epic">
-<h2>🛡 Epic Hero Wars</h2>
+<div id="epic" class="section">
+<h2>⚡ ACC EPIC HERO WAR</h2>
 <div class="card">
-Level: 85<br>
-Hero Hiếm: 5<br>
-Giá: 129K<br><br>
-<button class="buy">Mua Ngay</button>
-<button class="demo" onclick="demoGame('Epic Hero Wars')">Chơi Thử Demo</button>
+<p>ACC FULL HERO</p>
+<p>Giá: 129K</p>
+<button>Mua ngay</button>
 </div>
-</section>
+</div>
 
-<section id="random">
-<h2>🎁 Random 49K</h2>
+<div id="random" class="section">
+<h2>🎁 RANDOM ACC 49K</h2>
 <div class="card">
-Cơ hội nhận ACC VIP 300K+<br><br>
-<button class="buy" onclick="random49k()">Thử Quay 49K</button>
+<p>Random may mắn siêu lời</p>
+<p>Giá: 49K</p>
+<button>Mua ngay</button>
 </div>
-</section>
+</div>
 
 <footer>
-© 2026 DRAGONX FOUR GODS SHOP | Uy Tín Làm Nên Thương Hiệu
+⚡ DRAGONX SHOP – Uy tín tạo thương hiệu ⚡
 </footer>
 
 </body>
